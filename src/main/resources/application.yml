@@ -1,0 +1,4 @@
+jwt:
+  secret: 4A8D7C9E1F234567890123456789ABCDEFFEDCBA9876543210123456789ABCDEF
+  access-token-expiration: 900000
+  refresh-token-expiration: 604800000
